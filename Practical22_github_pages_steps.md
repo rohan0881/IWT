@@ -2,13 +2,13 @@
 
 ```bash
 Steps and Git commands
-# 1. Project folder (tested and optimised static website from Experiment 21)
+# 1. Project folder
 codecarnival/
 |-- index.html
 |-- css/styles.min.css
 `-- img/ (WebP images)
 
-# 2. Create the repository on GitHub:   New repository -> name: codecarnival-2026 -> Public -> Create
+# 2. Create the repository on GitHub:
 
 # 3. Upload the files from Git Bash / VS Code terminal
 cd codecarnival
