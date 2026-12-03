@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Product Cards - Box Model</title>
+  <style>
+    * { box-sizing: border-box; }           /* width includes padding and border */
+    body { font-family: Arial, sans-serif; background: #eceff1; margin: 0; padding: 20px; }
+    h1 { text-align: center; margin-bottom: 24px; }
+    .cards { text-align: center; }
+    .card {
+      display: inline-block;
+      width: 250px;                         /* width */
+       min-height: 400px;                   /* height */
+      margin: 12px;                         /* outside space */
+      padding: 16px;                        /* inside space */
+      border: 2px solid #1a237e;                /* border */
+      border-radius: 10px;
+      background-color: #ffffff;            /* background */
+      vertical-align: top;
+      text-align: left;
+    }
+    .img { height: 150px; border-radius: 6px; margin-bottom: 12px; }
+    .a { background: linear-gradient(135deg, #5c6bc0, #1a237e); }
+    .b { background: linear-gradient(135deg, #26a69a, #004d40); }
+    .c { background: linear-gradient(135deg, #ffa726, #e65100); }
+    .price { color: #1a237e; font-size: 22px; font-weight: bold; }
+    .buy { background: #1a237e; color: #fff; padding: 8px 20px; border: 0; margin-top: 8px; }
+  </style>
+</head>
+<body>
+  <h1>Our Products</h1>
+  <div class="cards">
+    <div class="card"><div class="img a"></div>
+      <h3>Mechanical Keyboard</h3><p>Hot-swap switches, RGB backlight.</p>
+      <p class="price">Rs. 2,499</p><button class="buy">Buy Now</button></div>
+    <div class="card"><div class="img b"></div>
+      <h3>Wireless Mouse</h3><p>Ergonomic, 18-month battery.</p>
+      <p class="price">Rs. 799</p><button class="buy">Buy Now</button></div>
+    <div class="card"><div class="img c"></div>
+      <h3>USB-C Hub</h3><p>HDMI, USB 3.0 and card reader.</p>
+      <p class="price">Rs. 1,299</p><button class="buy">Buy Now</button></div>
+  </div>
+</body>
+</html>
