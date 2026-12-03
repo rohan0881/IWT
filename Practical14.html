@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Food Menu - Flexbox</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { font-family: Arial, sans-serif; margin: 0; background: #fff8e1; }
+    header { background: #e65100; color: #fff; padding: 18px; text-align: center; }
+    .menu {
+      display: flex;                 /* flex container                  */
+      flex-direction: row;           /* direction of the main axis      */
+      flex-wrap: wrap;               /* items move to next line         */
+      justify-content: center;       /* alignment on main axis          */
+      align-items: stretch;          /* alignment on cross axis         */
+      gap: 18px;                     /* spacing between items           */
+      padding: 24px;
+    }
+    .item { flex: 1 1 240px; max-width: 280px; background: #fff; border-radius: 10px;
+            overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,.15); }
+    .pic { height: 110px; }
+    .info { padding: 12px 16px; }
+    .row { display: flex; justify-content: space-between; align-items: center; }
+    .price { color: #e65100; font-weight: bold; }
+    .p1 { background: #ef6c00; } .p2 { background: #c62828; } .p3 { background: #6a1b9a; }
+    .p4 { background: #2e7d32; } .p5 { background: #00838f; } .p6 { background: #5d4037; }
+  </style>
+</head>
+<body>
+  <header><h1>Campus Cafe Menu</h1></header>
+  <div class="menu">
+    <div class="item"><div class="pic p1"></div><div class="info">
+      <div class="row"><h3>Veg Burger</h3><span class="price">Rs. 99</span></div>
+      <p>Crispy patty with fresh veggies.</p></div></div>
+    <div class="item"><div class="pic p2"></div><div class="info">
+      <div class="row"><h3>Cheese Pizza</h3><span class="price">Rs. 229</span></div>
+      <p>Mozzarella, tomato and oregano.</p></div></div>
+    <div class="item"><div class="pic p3"></div><div class="info">
+      <div class="row"><h3>White Sauce Pasta</h3><span class="price">Rs. 169</span></div>
+      <p>Creamy pasta with herbs.</p></div></div>
+    <div class="item"><div class="pic p4"></div><div class="info">
+      <div class="row"><h3>Veg Sandwich</h3><span class="price">Rs. 89</span></div>
+      <p>Grilled sandwich with mint chutney.</p></div></div>
+    <div class="item"><div class="pic p5"></div><div class="info">
+      <div class="row"><h3>Iced Tea</h3><span class="price">Rs. 59</span></div>
+      <p>Lemon iced tea, served chilled.</p></div></div>
+    <div class="item"><div class="pic p6"></div><div class="info">
+      <div class="row"><h3>Choco Lava Cake</h3><span class="price">Rs. 79</span></div>
+      <p>Warm cake with molten centre.</p></div></div>
+  </div>
+</body>
+</html>
