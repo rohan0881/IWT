@@ -1,0 +1,16 @@
+/* style.css - external stylesheet for Experiment 23 */
+body {
+  font-family: Arial, sans-serif;
+  max-width: 800px;
+  margin: 24px auto;
+  padding: 0 16px;
+  color: #1e293b;
+}
+header { border-bottom: 3px solid #2563eb; margin-bottom: 16px; }
+a:focus, button:focus { outline: 3px solid orange; }
+img { max-width: 100%; height: auto; }
+.checks { list-style: none; padding: 0; }
+.checks li { padding: 8px 12px; margin: 6px 0; background: #f1f5f9; border-radius: 6px; }
+.checks li.done { background: #dcfce7; }
+.checks li.done::before { content: "✔ "; color: #15803d; }
+#status { color: #15803d; font-weight: bold; }
