@@ -1,0 +1,21 @@
+Practical 23
+
+Aim: To maintain the deployed website by updating the content, checking and correcting the broken links, validating HTML and CSS, and checking the accessibility and the responsive behaviour on different screen sizes.
+
+Description: practical23.html and practical23.css are the updated version of the website of Practical 22. The changes done during the maintenance are:
+1. Content updated: the About text now says that the site is updated regularly and a new "Latest Updates" section is added with the new items.
+2. Broken link fixed: the menu had a link to the contacts page (href="contacts.html") which does not exist, so it was giving a 404 error. It is changed to the Contact section of the same page (href="#contact").
+3. The external link opens in a new tab with rel="noopener" for safety.
+4. A meta description is added for search engines.
+5. Accessibility: aria-label is given to the nav, text colour is made darker for better contrast, and a clear outline is shown on the links when they are focused with the keyboard.
+6. Responsive: a media query is added so that on screens up to 500px the menu links come one below the other instead of being cut.
+
+Checks to be done after every update:
+- open every link of the menu and the external links and see that none gives an error
+- check the HTML at validator.w3.org and the CSS at jigsaw.w3.org/css-validator
+- press Tab to move through all links with the keyboard
+- change the screen size in the browser (F12, device toolbar) and see that nothing breaks
+After the changes are uploaded to the GitHub repository the updated site is shown on the same link after a minute or two.
+
+Output:
+The website looks like the earlier one, with one more menu item (Updates) and a new white box with two green-bordered update messages. All menu links scroll to their sections and on a phone the menu links are shown one below the other.
