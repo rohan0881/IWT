@@ -1,0 +1,8 @@
+Practical 8
+
+Aim: To prepare an online college course webpage using suitable meta tags, favicon, page title, semantic elements, headings and basic SEO practices.
+
+Description: The head of the page has a proper title, meta description, keywords, author, robots and viewport tags and Open Graph tags (og:title, og:description, og:type) which are used when the page is shared. The favicon is added with a link rel="icon" tag (a small blue W icon written inside the tag, so no extra file is needed). In the body, semantic tags (header, nav, main, section, article, footer) are used with one h1 and h2, h3 under it in order, the image has an alt text, and the menu links point to the sections.
+
+Output:
+The browser tab shows the title "Introduction to Web Technologies | Chitkara University" with a blue W favicon. The page has a blue header with the course name and code, a menu bar, then the overview with an image, the three module boxes and the list of outcomes, and a dark footer. The meta tags are not visible on the page but can be seen using View Page Source.
