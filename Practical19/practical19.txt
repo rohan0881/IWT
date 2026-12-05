@@ -1,0 +1,8 @@
+Practical 19
+
+Aim: To build a student portal interface using Bootstrap navbar, responsive navigation, forms, buttons, cards and grid components.
+
+Description: Bootstrap 5 CSS is linked from the CDN. The portal has a navbar (navbar, navbar-brand, nav-link), buttons (btn btn-primary, btn-outline-secondary, btn-success, btn-sm), a row of three cards (card, card-header, card-body) placed with the grid (col-md-4) and a login form made with the form-control, form-select, form-check and form-label classes. The navbar links are kept in a row with flex-wrap, so they fit on a phone screen as well. The collapsing hamburger menu of Bootstrap needs the Bootstrap JavaScript file, so it is not used here as the practical is to be done only with HTML and CSS.
+
+Output:
+A blue navbar with the Student Portal name and the Home, Courses and Login links. Below it a grey welcome box with two buttons, then three course cards (each with a header showing the course code, a title, a line and an Open button) which get a shadow on hover, and a login form with email, password, semester dropdown, remember me checkbox and a green Login button. On a phone the three cards come one below the other.
