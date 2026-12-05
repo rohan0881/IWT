@@ -1,0 +1,8 @@
+Practical 18
+
+Aim: To develop a web page layout using the Bootstrap grid system and utility classes.
+
+Description: The Bootstrap 5 CSS file is linked from the CDN (the internet is needed to load it). Only the CSS of Bootstrap is used, the Bootstrap JavaScript file is not added. The page uses container and row with columns: three equal columns (col-md-4), a 8 and 4 column split (col-lg-8 and col-lg-4) and four boxes with col-12 col-sm-6 col-lg-3, which means 1 box per row on a phone, 2 on a tablet and 4 on a desktop. Utility classes used are bg-primary, text-white, text-center, py-4, my-4, p-3, mb-3, border, rounded, shadow-sm, h-100, d-flex, justify-content-between, align-items-center, fw-bold, text-muted and badge. The small CSS file only styles the coloured boxes.
+
+Output:
+A blue header with the title, then a row of three grey information boxes (Admissions, Departments, Placements), a wide News box with a yellow Notice box next to it, a row of four coloured boxes (green, red, light blue, black) and a grey strip with a "New" badge. A dark footer ends the page. When the window is made smaller the three boxes and the four boxes come one below the other.
