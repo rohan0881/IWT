@@ -1,0 +1,24 @@
+Practical 21
+
+Aim: To test a responsive college event webpage on different browsers and screen sizes, find the compatibility problems, and optimize its images, CSS and media to improve the loading speed.
+
+Description: The page has three images, one video and one CSS file. The optimizations done are:
+1. Images have width and height attributes, so the browser keeps the space ready and the page does not jump while loading.
+2. loading="lazy" is added to the images so that they are downloaded only when the user scrolls near them, and decoding="async" so they do not block the page.
+3. The video has preload="none", so it is not downloaded until the user plays it.
+4. max-width: 100% and height: auto on images and video so they fit every screen size.
+5. The CSS file is written in a compact way (no extra spaces, no unused rules) and is a single file, so only one request is needed.
+6. Only one small media query is used for the phones.
+For real projects the image files should also be compressed (for example to WebP or smaller JPG) before uploading.
+
+Testing table (fill after opening the page in each browser and size, and check the points):
+Browser / size            | Layout fine | Images load | Video plays | Problem found
+Chrome - desktop          |             |             |             |
+Edge - desktop            |             |             |             |
+Firefox - desktop         |             |             |             |
+Chrome - tablet (768px)   |             |             |             |
+Chrome - phone (375px)    |             |             |             |
+(Use F12 and the device toolbar to change the screen size. The Network tab shows the page size and the time taken to load.)
+
+Output:
+A brown header with the event name, a gallery where the three photos are in a row on a big screen and come one below the other on a phone, a video box which starts loading only after pressing play, and the event details. In the Network tab the images load one by one while scrolling.
