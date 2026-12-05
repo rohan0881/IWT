@@ -1,0 +1,16 @@
+Practical 10
+
+Aim: To improve the college/student webpage using semantic HTML elements, meaningful labels, alternative text for images, accessible form controls, keyboard friendly navigation and other accessibility features.
+
+Description: The accessibility points used in the page are:
+1. lang="en" on the html tag so that screen readers pick the right language.
+2. Semantic tags (header, nav, main, section, footer) and the headings in proper order.
+3. A "Skip to main content" link as the first link, which shows only when it gets keyboard focus.
+4. The image has a meaningful alt text.
+5. The nav has aria-label and every link can be reached with the Tab key.
+6. The table has a caption and th with scope attributes.
+7. Every form control has a label connected with for and id, required fields use required and aria-required, the hint is connected with aria-describedby and autocomplete is given for name and email.
+8. A thick orange outline on focus, large font size and dark text on white background for good contrast.
+
+Output:
+The page looks like a normal simple page: a blue header with the menu, the college image with some text, a results table with a caption, and the contact form. Pressing the Tab key moves through the links and form fields one by one with an orange outline, and the first Tab shows the black "Skip to main content" link at the top left corner.
