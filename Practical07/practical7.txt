@@ -1,0 +1,8 @@
+Practical 7
+
+Aim: To improve the student registration form by adding HTML5 validation with required, pattern, min, max, minlength, maxlength, email and other suitable attributes.
+
+Description: Every input in the form has a validation rule. required makes the field compulsory, pattern checks the value with a regular expression (letters only for name, 10 digits for roll number, mobile number starting with 6 to 9), minlength and maxlength limit the characters of name and password, min and max limit the age, percentage and date of birth, and type="email", "tel", "url", "number" and "date" give the browser's own checking. The title attribute shows the message for pattern. CSS :valid and :invalid pseudo-classes colour the border green or red. No JavaScript is used, the browser does the checking.
+
+Output:
+The form shows labels on the left and boxes on the right. Required boxes have a red border till the correct value is typed and then the border becomes green. If Submit is clicked with a wrong or empty field, the browser stops it and shows a message such as "Please fill out this field" or the text written in title. The form is submitted only when all fields are correct.
