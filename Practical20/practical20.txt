@@ -1,0 +1,18 @@
+Practical 20
+
+Aim: To find and correct the errors (wrongly aligned elements, links not working, HTML and CSS errors) in a college website using the browser developer tools, and to validate the corrected HTML and CSS code.
+
+Description: The college page given at the start had errors. They were found with the Elements, Console and Network tabs of the browser developer tools (F12) and with the W3C validators. The files practical20.html and practical20.css are the corrected version. The errors and their corrections are:
+
+1. The <!DOCTYPE html> line was missing at the top, so the browser worked in quirks mode. Added it.
+2. The <title> tag was missing in the head. Added <title>College Website</title>.
+3. The About link was written as href="abuot.html" (wrong spelling and no such file), so it was not working. Changed to href="#about" so that it goes to the About section.
+4. The Courses link had href="#course" while the section id was "courses". Changed the link to "#courses".
+5. The image had no alt attribute and no width and height. Added alt="College building" and the size.
+6. A </div> was closed in place of </section> and the <li> tags of the list were not closed properly. Fixed the closing tags.
+7. In the CSS, "colour: white;" was written instead of "color: white;" in the header, and a semicolon was missing after "padding: 15px 20px" which broke the next property. Corrected both.
+8. The header was not aligned because justify-content was written for an element which was not a flex container. Added display: flex to the header so the name is on the left and the menu is on the right.
+9. The image was going outside the screen on small screens. Added max-width: 100% and height: auto.
+
+Output:
+After the corrections all the menu links scroll to their sections, the image shows with its alt text, the header has the college name on the left and the menu on the right in one line, and the page has no errors in the Console tab. The corrected files should be checked again at validator.w3.org (HTML) and jigsaw.w3.org/css-validator (CSS) and a screenshot of the result can be added in the practical file.
