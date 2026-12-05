@@ -1,0 +1,8 @@
+Practical 3
+
+Aim: To build a department webpage using semantic HTML5 elements such as header, nav, section, article, aside and footer.
+
+Description: The page is made only with semantic tags instead of plain divs. header holds the department name, nav has the menu links, main contains the section (with article blocks inside it) and an aside for news, and footer has the copyright line. CSS flexbox is used to put the section and the aside side by side.
+
+Output:
+A blue header with the department name at the top and a darker menu bar under it. Below that the About and Programmes content is shown in a white box on the left with two bordered article blocks, and the Latest News box in light yellow on the right. A dark footer is at the bottom.
