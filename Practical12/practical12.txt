@@ -1,0 +1,14 @@
+Practical 12
+
+Aim: To create a student profile webpage showing element, class, ID, attribute and combined selectors along with specificity and inheritance.
+
+Description: Each type of selector is used in the CSS file with a comment above it:
+1. Element selector: body, h1, p
+2. Class selector: .profile, .highlight
+3. ID selector: #special
+4. Attribute selector: a[target="_blank"], input[type="text"], input[type="email"]
+5. Combined selectors: descendant (.profile li), child (.profile > h2), adjacent sibling (h3 + a) and group (input[type="text"], input[type="email"])
+Specificity: the paragraph with class highlight is dark red (p.highlight is stronger than p) and the paragraph with the id special gets a green background because the id selector is stronger than the class selector. Inheritance: the font family and color are written only for the note box, but the paragraphs inside it also take them (the second rule uses inherit). The border is not inherited by the paragraphs.
+
+Output:
+The profile is in a box with a blue border. The name is in blue, the list items are purple, the first paragraphs are dark grey, the class paragraph has a yellow background and the id paragraph has a green background. The GitHub link is green and bold (it opens in a new tab), the text box has a blue border and the email box has an orange border. Below the profile a dashed box shows the paragraphs in Courier font and dark red color which they got from the box.
