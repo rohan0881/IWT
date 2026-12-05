@@ -1,0 +1,8 @@
+Practical 2
+
+Aim: To create a basic HTML5 webpage for a personal profile showing the HTML5 document structure, headings, paragraphs, text formatting, comments and hyperlinks.
+
+Description: The page uses the HTML5 structure (DOCTYPE, html, head, body) and has headings from h1 to h3, paragraphs, text formatting tags (strong, em, u, b, mark, sub, sup, del, ins, small), comments and hyperlinks (to GitHub, the university website and a link to the top of the page).
+
+Output:
+The page opens with the name as a big heading and a subheading below it. Under that are the About Me and Education sections with bold, italic, underlined and highlighted words, then the formatting examples (H2O, 5 squared, striked and inserted text) and the list of links at the bottom. The comments are not visible in the browser.
