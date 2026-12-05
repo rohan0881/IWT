@@ -1,0 +1,8 @@
+Practical 5
+
+Aim: To create a college event webpage using images, audio and video with the proper HTML5 elements and attributes.
+
+Description: The page is for a college tech fest. It uses the img tag (with src, alt, width and height) inside figure and figcaption, the video tag with controls and a poster image, and the audio tag with controls. Both audio and video use the source tag with a type so that the browser can pick the format. The media files are taken from W3Schools sample links, so the internet is needed to see them. They can be replaced with own files kept in the same folder.
+
+Output:
+The page has a heading, two event photos with captions side by side, a video player with play button and a poster image, and an audio player. At the end there is a small list with the venue and the events. The video and audio can be played using their controls.
