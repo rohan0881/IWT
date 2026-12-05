@@ -1,0 +1,8 @@
+Practical 11
+
+Aim: To create a webpage and style it using inline, internal and external CSS, showing selectors, colors, units, typography and basic text styling.
+
+Description: The page has all three ways of adding CSS. Inline CSS is written in the style attribute of a paragraph, internal CSS is written inside the style tag in the head and external CSS is in the file practical11.css which is linked with the link tag. In the CSS file the element selector (body, h1), class selector (.px, .text1) and id selector (#c1) are used. Colors are given as a name, hex code, rgb and hsl, units used are px, em, rem and %, and the text is styled with font-family, font-weight, font-style, line-height, text-transform, letter-spacing, text-decoration, text-shadow and text-align.
+
+Output:
+The heading is centered in blue. The first paragraph is red and bigger (inline). The h2 headings are dark green with a serif font and the yellow box has an orange border (internal). The external text is in a light blue box. Then four lines in four different colors, four lines with different sizes, the half-width grey box, and the last four lines showing italic bold text, uppercase spaced text, underlined text with shadow, and centered text.
