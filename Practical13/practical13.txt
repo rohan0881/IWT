@@ -1,0 +1,8 @@
+Practical 13
+
+Aim: To design a product/service card layout using margin, padding, border, background, width, height and the CSS box-sizing property.
+
+Description: Three service cards (Basic, Standard and Premium) are made with the box model properties. Each card has a fixed width of 250px and height of 280px, padding of 20px inside, a border of 2px, a margin of 10px outside and a white background. box-sizing: border-box is applied to all elements, so the padding and border are counted inside the 250px width and the card does not become bigger than that. The middle card has a different background to look featured.
+
+Output:
+Three white cards with blue borders and round corners are placed in a row in the center of the page on a light grey background. Each has the plan name, the price in big bold text, a short line and an orange Order Now button. The middle card is blue with white text.
