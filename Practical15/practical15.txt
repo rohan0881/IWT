@@ -1,0 +1,8 @@
+Practical 15
+
+Aim: To create a responsive news portal webpage that works on mobile phones, tablets and desktops using viewport units, relative units, breakpoints and media queries.
+
+Description: The viewport meta tag is added in the head so that phones do not zoom out the page. The page is made mobile first. For phones everything is in one column, the menu links are one below another. The first media query (min-width: 600px) is for tablets where the menu becomes a row and the news articles are shown in two columns using grid. The second media query (min-width: 992px) is for desktops where the sidebar (Trending) comes on the right and the heading becomes bigger. For sizes, relative units are used: vw for the header padding, % for the page padding, rem for the font size, and fr units for the grid columns.
+
+Output:
+On a phone: a dark header, the menu links stacked one by one in red, the four news boxes one below the other and the Trending box at the end. On a tablet: the menu is in a single row and the news boxes are in two columns. On a desktop: the news boxes are in the main part on the left and the Trending box is on the right side. The layout changes when the browser window is resized.
