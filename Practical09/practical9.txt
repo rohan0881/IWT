@@ -1,0 +1,8 @@
+Practical 9
+
+Aim: To create a college/student portal webpage with a well organised navigation menu, clear content sections, buttons, forms and feedback messages, using basic UI/UX principles.
+
+Description: The portal has a fixed pattern on all sections: a header with the menu, white content boxes on a light background, the same blue colour for buttons and headings (kept in CSS variables), and clear spacing. The active menu item and the hovered buttons change colour so the user knows where they are. Notices are shown in four message types (success, warning, error, info) with different colours and a coloured left border. The feedback form has labels above each box, so it is easy to fill. The cards and the layout shrink properly on a small screen using flex-wrap.
+
+Output:
+A blue top bar with the Student Portal name and the menu (Home, Courses, Notices, Feedback). Below it are the white boxes: Welcome with two buttons, three course cards, four coloured notice messages (green, yellow, red and blue), and the feedback form with a Submit Feedback button. A dark footer is at the end.
