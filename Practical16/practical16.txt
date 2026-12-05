@@ -1,0 +1,8 @@
+Practical 16
+
+Aim: To develop a webpage with pseudo-classes and pseudo-elements, and to use the ::before and ::after pseudo-elements to add decorative or useful content without changing the HTML.
+
+Description: Pseudo-classes used: :hover and :visited on links, :hover and :active on the button, :focus on the text box, and :first-child, :last-child, :nth-child(even) and :not() on the list items. Pseudo-elements used: ::before adds a green tick before each subject and the opening quote mark before the quotation, ::after adds a small arrow after the external link, the closing quote mark and a red star after the labels of the form (the star shows that the field is required), ::first-letter makes the first letter of the paragraph big, ::first-line colours its first line and ::selection changes the colour of the selected text. All these extra things are added only from the CSS file and the HTML does not have them.
+
+Output:
+The links change to red when the mouse is over them and the button turns green on hover and black while pressed. The text box gets an orange border when clicked. In the list the first subject is bold, alternate rows have a light background, each has a green tick in front, and the last one is grey. The quote comes with big blue quotation marks, the labels in the form have a red star, the paragraph starts with a big dark red letter and the selected text turns yellow.
