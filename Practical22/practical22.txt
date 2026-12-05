@@ -1,0 +1,17 @@
+Practical 22
+
+Aim: To deploy a tested and optimized static website on GitHub Pages by creating and configuring the repository and uploading the website files.
+
+Description: The website is a small static site with practical22.html and practical22.css. GitHub Pages looks for a file named index.html, so for deployment the html file is renamed to index.html (and the link to the css file inside it is changed to the css file name used in the repository, for example style.css). Steps followed:
+1. Log in to GitHub and click New repository.
+2. Give the repository a name (for example my-college-site), keep it Public and create it.
+3. Click Add file, then Upload files, and upload index.html and the css file. Click Commit changes.
+4. Go to Settings of the repository and open Pages from the left side.
+5. Under Build and deployment select Source as "Deploy from a branch", choose the branch main and the folder / (root), and click Save.
+6. Wait for one or two minutes. The link of the website is shown on the same page.
+
+The link of the website will be of this form:
+https://rohan0881.github.io/<repository-name>/
+
+Output:
+After the deployment the website opens from the link above in any browser. It has a blue header with the title and menu, and three white boxes for About, Practicals and Contact, and a dark footer. A screenshot of the Pages settings and of the live website can be added in the practical file.
