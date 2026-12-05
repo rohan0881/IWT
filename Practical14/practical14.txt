@@ -1,0 +1,8 @@
+Practical 14
+
+Aim: To develop a responsive food menu using CSS Flexbox for alignment, spacing, direction, wrapping and sizing.
+
+Description: Flexbox is used at three places. The nav uses display: flex with flex-direction: row, justify-content: center and gap to place the links in the center. The menu container uses flex-wrap: wrap and gap so the items move to the next line when there is no space. Each item has flex: 1 1 250px, which means it can grow and shrink but starts at 250px, so the number of items in a row changes with the screen size. Inside every item flex-direction: column and justify-content: space-between keep the price at the bottom and align-self: flex-end moves it to the right.
+
+Output:
+A red header with the canteen name and a darker menu bar with three links. Below, the six food items are shown as white cards, three in a row on a laptop screen, two on a tablet and one on a phone, and all cards in a row have the same height. Each card shows the dish name in red, a short line and the price in a yellow tag at the bottom right.
