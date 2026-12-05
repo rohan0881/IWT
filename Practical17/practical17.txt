@@ -1,0 +1,8 @@
+Practical 17
+
+Aim: To develop a website by applying CSS transforms, transitions and keyframe animations to images, buttons, cards and other interface elements.
+
+Description: Transforms used are translateY, rotate, scale, skewX and translateX. Transitions (the transition property with a time) make the hover effects smooth instead of sudden: the cards lift up, rotate or zoom, the image zooms inside its box (overflow: hidden keeps it in the frame) and the button changes colour and tilts. Keyframe animations (@keyframes with animation) are used for the heading fade in, the pulsing button, the bouncing ball, the spinning square and the sliding square, which run all the time. No JavaScript is used.
+
+Output:
+The heading fades in from the top when the page opens. Moving the mouse over the first card lifts it with a shadow, the second one rotates a little and the third one becomes bigger. The image zooms inside its frame on hover. The first button turns green and tilts, the second button keeps pulsing. At the bottom a red ball keeps bouncing, a blue square keeps spinning and a green square keeps sliding left and right.
