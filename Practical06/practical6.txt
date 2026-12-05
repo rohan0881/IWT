@@ -1,0 +1,8 @@
+Practical 6
+
+Aim: To create an HTML5 form for student registration using text fields, password fields, radio buttons, checkboxes, dropdown lists, text areas and buttons.
+
+Description: The form is divided into two fieldsets (Personal Details and Course Details). It has text, email and password inputs, radio buttons for gender, a select dropdown for the course, checkboxes for interests, a textarea for the address and the buttons Register (submit), Clear (reset) and Cancel. Each input has a label connected with the for and id attributes.
+
+Output:
+A white form box with two bordered sections. The first one has Full Name, Email, Password and the three gender radio buttons. The second one has the course dropdown, the three interest checkboxes and the address box. The blue Register button, Clear button and Cancel button are at the end. Clear empties the form and Register does not send the data anywhere because action is "#".
