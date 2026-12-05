@@ -1,0 +1,8 @@
+Practical 4
+
+Aim: To develop a course information webpage using ordered and unordered lists, nested lists, tables, hyperlinks and navigation links.
+
+Description: The page lists the first semester subjects in a table, the topics of web technologies in a nested unordered list, the steps to join the course in an ordered list with a nested list inside it, and some external links. The menu at the top uses links that jump to the sections of the same page and there is a Back to top link at the bottom.
+
+Output:
+A heading with a menu line under it (Subjects | Web Technologies Topics | How to Join | Useful Links). Below are the 3 row table with blue header and striped rows, the bulleted list with sub bullets, the numbered list with a, b sub points, and the two external links. Clicking a menu link scrolls to that section.
