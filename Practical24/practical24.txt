@@ -1,0 +1,14 @@
+Practical 24
+
+Aim: To develop a complete responsive website as a mini project, using HTML5, CSS3 and Bootstrap, along with testing, optimization and deployment techniques.
+
+Description: The project is the website "Campus Hub" for a college. It is a single page with a sticky navbar and the sections Home (hero banner), About, Courses, Events and Contact, and a footer. What is used from each topic of the course:
+HTML5 - semantic tags (nav, header, main, section, footer), image with alt text, form with labels and validation attributes (required, minlength, type="email"), meta description and viewport tag.
+CSS3 - gradient background in the hero, hover transform and transition on the course cards, smooth scrolling, focus outline for keyboard users, and a media query for phones.
+Bootstrap - grid (row, col-md, col-lg), cards, navbar, buttons, form-control classes, img-fluid and the utility classes. Only the Bootstrap CSS is used (from the CDN), no JavaScript.
+Testing - checked in the browser with different screen sizes using the device toolbar of Developer Tools (F12), and the HTML and CSS can be checked with the W3C validators.
+Optimization - lazy loading and the width and height attributes for images, one CSS file and one small custom CSS file.
+Deployment - the html file is renamed to index.html and uploaded to a public GitHub repository, and then GitHub Pages is turned on from the repository Settings (steps are given in Practical 22).
+
+Output:
+A dark navbar which stays at the top while scrolling, a blue banner with the heading and a yellow Explore Courses button, the About section with the text on one side and a photo on the other, three course cards that lift on hover, two event pictures with a notice box, and a contact form with a Send Message button. At the end there is a dark footer. On a phone all the columns come one below the other.
