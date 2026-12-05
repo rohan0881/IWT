@@ -1,0 +1,14 @@
+Practical 1
+
+Aim: To explain client-server architecture and observe HTTP requests and responses using the browser developer tools.
+
+Description: In client-server architecture the browser (client) sends an HTTP request to a web server and the server sends back an HTTP response (HTML, CSS, images etc.). The Network tab of the Developer Tools (F12) lists every request a page makes along with its method, status code, headers and response. The page practical1.html explains this with a small diagram, a table of request/response parts and the steps to use the Network tab.
+
+Output:
+The page shows the heading, a diagram with the Client box and Server box and the request/response arrows between them, a table comparing HTTP request and response, and the numbered steps for opening the Network tab.
+
+Example of what the Network tab shows after reloading a page (values depend on the website):
+Request Method : GET
+Status Code    : 200 OK
+Content-Type   : text/html; charset=UTF-8
+Other requests : CSS, images and fonts, each with its own status code
